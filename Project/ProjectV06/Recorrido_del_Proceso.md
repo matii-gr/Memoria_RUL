@@ -243,8 +243,9 @@ dar la versión final y, si se pregunta, contar el cambio:
    tres variantes de CNN + LSTM, y en la Reunión 03 se comentó la sobreestimación en esos
    motores. Las decisiones de V02 a V04 se tomaron solo con validación y reglas fijadas de
    antemano, y en V02 la configuración final se evaluó en prueba una sola vez. Pero la memoria
-   dice que "el conjunto de prueba se evaluó una sola vez" sin mencionar V01. Conviene decidir
-   si agregar una frase en la metodología que lo declare. La respuesta honesta en la defensa:
+   dice que "el conjunto de prueba se evaluó una sola vez" sin mencionar V01. Se decidió (10 dic)
+   no agregar a la memoria una frase que lo declare, así que hay que tener lista la respuesta
+   por si la comisión revisa el repositorio. La respuesta honesta en la defensa:
    el conjunto se vio en V01 con otros modelos, eso pudo influir en dar prioridad a la zona
    final y a la sobreestimación (que ya había pedido el profesor en la Reunión 02), pero
    ninguna regla de selección usó métricas de prueba.
